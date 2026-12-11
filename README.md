@@ -73,7 +73,7 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 **Figure 2:** Virtual Lab simulation – open circuit test
 
-<img width="702" height="415" alt="706785329-8af9cc62-337c-4564-94b4-9c937bccf8f1" src="https://github.com/user-attachments/assets/dc24ff36-cf7e-4d7b-998a-ec7793c29543" />
+<img width="1298" height="733" alt="Screenshot 2026-12-11 142204" src="https://github.com/user-attachments/assets/73c75f45-8650-47d6-a7a1-373e80de9097" />
 
 
 
@@ -81,7 +81,8 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 **Figure 3:** Virtual Lab simulation – load test
 
-<img width="1113" height="501" alt="706785436-d3dc40b1-07e7-4900-93d9-3c4c8942db5d" src="https://github.com/user-attachments/assets/69c35297-bda3-4f94-b55f-b150fd4ff3f1" />
+<img width="1627" height="735" alt="Screenshot 2026-12-11 140540" src="https://github.com/user-attachments/assets/ad7865bf-98e5-444e-bb66-46761d7e622e" />
+
 
 
 
@@ -89,16 +90,17 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test
 
-| S. No. | Voltage(V) | Current(A) |
-|:---:|:---:|:---:|
-| 1 |115 |0.16|
-| 2 |120|10.18 |
-| 3 |129|0.21 |
-| 4 |135 |0.24 |
-| 5 |133 |0.23 |
-| 6 |138 |0.28 |
-| 7 |135 |0.24 |
-| 8 |136 |0.20 |
+ S.No. | Voltage (V) | Current (A) |
+|:-----:|:-----------:|:-----------:|
+| 1 | 0 | 0 |
+| 2 | 115 | 0.16 |
+| 3 | 120 | 0.18 |
+| 4 | 126 | 0.20 |
+| 5 | 129 | 0.21 |
+| 6 | 133 | 0.23 |
+| 7 | 135 | 0.24 |
+| 8 | 138 | 0.28 |
+| 9 | 142 | 0.30 |
 
 ### B. Load test
 
@@ -125,7 +127,8 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 **Figure 4:** Open circuit characteristics
 
-<img width="497" height="216" alt="706787356-27b56187-dd24-43a6-b8f7-728043fa9f28" src="https://github.com/user-attachments/assets/dd7a4464-1409-47f2-8a59-31449391b6ad" />
+<img width="728" height="348" alt="Screenshot 2026-12-11 142812" src="https://github.com/user-attachments/assets/f7ebb60a-573f-4faa-a1f1-e1b19b6f5a4e" />
+
 
 
 
@@ -134,7 +137,9 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 **Figure 5:** Load characteristics
 
-<img width="1103" height="332" alt="706787400-5d9c0469-df45-47ae-b9db-53087c40064b" src="https://github.com/user-attachments/assets/ce6436b3-767d-4c17-8bbc-e553103d6f4d" />
+<img width="1851" height="606" alt="Screenshot 2026-12-11 141458" src="https://github.com/user-attachments/assets/399511bb-e927-41ca-aa91-283f06c84fa4" />
+
+
 
 
 ## RESULT
